@@ -137,3 +137,5 @@ rtt min/avg/max/mdev = 0.150/0.514/19.860/1.227 ms, pipe 2, ipg/ewma 0.557/0.374
 - Übung 2.7 (Firewall)
 
 Grund: Organisarische Mangel im Infotech Labor (unerwarteter gemeinsame unterricht mit der 2AHITS)
+
+
