@@ -126,6 +126,57 @@ PING 192.168.9.52 (192.168.9.52) 56(84) bytes of data.
 rtt min/avg/max/mdev = 0.150/0.514/19.860/1.227 ms, pipe 2, ipg/ewma 0.557/0.374 ms
 ```
 
+## Übung 2.4 (Host Discovery)
+
+Anleitung von [Find All live Hosts IP addresses connected on network in Linux](https://www.geeksforgeeks.org/linux-unix/find-all-live-hosts-ip-addresses-connected-on-network-in-linux/)
+
+nmap tool installieren: 
+
+```bash 
+┌──(kali㉿kali)-[~]
+└─$ sudo apt update 
+ ```
+
+dann 
+
+```bash 
+┌──(kali㉿kali)-[~]
+└─$ sudo apt install nmap 
+ ```
+
+
+mit 
+
+```bash                                   
+┌──(kali㉿kali)-[~]
+└─$ ip addr 
+```
+
+den IP der Netzwerk heraus finden in unseren fall **192.168.112.141/24**
+
+```bash                                   
+┌──(kali㉿kali)-[~]
+└─$ nmap -sn 192.168.112.141/24
+```
+
+ausgabe: 
+
+```bash                                   
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-12-14 04:03 -0500
+Nmap scan report for 192.168.112.1
+Host is up (0.00021s latency).
+MAC Address: 00:50:56:C0:00:08 (VMware)
+Nmap scan report for 192.168.112.2
+Host is up (0.00035s latency).
+MAC Address: 00:50:56:F0:40:DE (VMware)
+Nmap scan report for 192.168.112.254
+Host is up (0.00028s latency).
+MAC Address: 00:50:56:F9:4E:F3 (VMware)
+Nmap scan report for 192.168.112.141
+Host is up.
+Nmap done: 256 IP addresses (4 hosts up) scanned in 3.04 seconds
+
+```
 
 # Nicht erledigte Aufgaben 
 
